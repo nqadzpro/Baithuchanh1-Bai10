@@ -1,0 +1,6 @@
+let a = Number(prompt ("Nhập số a: "));
+let b = Number(prompt ("Nhập số b: "));
+if (a % b === 0)
+    alert(a + " là bội số của " + b);
+else
+    alert(a + " không phải là bội số của " + b);
